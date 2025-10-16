@@ -1,0 +1,11 @@
+{
+  "tasks": {
+    "dev": "deno run main.ts"
+  },
+  "imports": {
+    "@inquirer/prompts": "npm:@inquirer/prompts@^7.9.0",
+    "@std/assert": "jsr:@std/assert@1",
+    "inquirer": "npm:inquirer@^12.10.0",
+    "mod": "npm:mod@^0.0.0"
+  }
+}
